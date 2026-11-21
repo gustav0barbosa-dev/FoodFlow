@@ -2,7 +2,7 @@
 
 **Plataforma de Delivery com Recomendação Personalizada**
 
-Projeto de portfólio desenvolvido para a vaga de **Estágio/Residência em AI Engineer** no iFood. O FoodFlow é um app de delivery mobile-first inspirado em iFood, 99Food e Keeta, com **busca de restaurantes por proximidade** (PostGIS) e um **sistema de recomendação personalizado** (LightGBM + re-ranking LoRA opcional) que aprende as preferências do usuário por turno — análogo ao sistema **Red** do iFood.
+Projeto de portfólio desenvolvido para **AI Engineer**. O FoodFlow é um app de delivery mobile-first inspirado em iFood, 99Food e Keeta, com **busca de restaurantes por proximidade** (PostGIS) e um **sistema de recomendação personalizado** (LightGBM + re-ranking LoRA opcional) que aprende as preferências do usuário por turno — análogo ao sistema **Red** do iFood.
 
 ## 📌 Índice
 
